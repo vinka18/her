@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+body{
+    color: #333;
+}
+/* HEADER*/
+header {
+    position: sticky;
+    top: 0;
+    background: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ff7e5f;
+}
+nav a {
+    margin: 10px;
+    text-decoration: none;
+    color:#333;
+    font-weight: 500;
+}
+nav a:hover {
+    color: #ff7e5f;
+}
+/*HERO*/
+.hero {
+    height: 100vh;
+    background: url('https: //source .unsplash .com/ 1600*900/?travel,luxury') center/
+    cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero-text {
+    background: rgba(0,0,0,0.6);
+    padding: 40px;
+    color: white;
+    text-align: center;
+    border-radius: 10px;
+}
+/*BUTTON*/
+.btn {
+    display: incline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #ff7e5f;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+}
+.btn:hover {
+    background: #feb47b;
+}
+/*SECTIONS*/
+.section {
+    padding: 80px 40px;
+    text-align: center;
+}
+.section h2{
+    margin-bottom: 20px;
+}
+
+/*CARDS*/
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    width: 250px;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+.card:hover {
+    transform: translateY(-10px);
+}
+/*GALLERY*/
+.gallery img {
+    width: 250px;
+    margin: 10px;
+    border-radius: 10px;
+}
+/*FORM*/
+input, textarea {
+    width: 70%;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+/*FOOTER*/
+footer {
+    background: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
